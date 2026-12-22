@@ -64,7 +64,7 @@ jobs:
         run: scripts/test-wired.sh
 
       - name: Run Checkov policy checks
-        uses: bridgecrewio/checkov-action@fbad74212186c2f7e34d7c9ca11520926da12d14 # pinned upstream commit
+        uses: bridgecrewio/checkov-action@172e92467db810283fc976574dcdd08a704bc432 # pinned upstream commit
         with:
           directory: .
           framework: terraform
